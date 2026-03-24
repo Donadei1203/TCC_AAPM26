@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  },
+  "scripts": {
+    "upload": "node serverUpload.js",
+    "patrimonio": "node serverPatrimonio.js",
+    "camisetas": "node serverCamisetas.js",
+    "todos": "concurrently \"npm run upload\" \"npm run patrimonio\" \"npm run camisetas\" \"npx json-server db.json\""
+  }
+}

@@ -1,0 +1,942 @@
+{
+  "patrimonio": [
+    {
+      "id": "2",
+      "descricao": "Conversor NTSC PALM",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "3",
+      "descricao": "Mesa de Ping Pong",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "4",
+      "descricao": "Video Cassete VHS",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "5",
+      "descricao": "Maquina fotográfica (filme)",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "6",
+      "descricao": "Máquina Copiadora XEROX",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "7",
+      "descricao": "Bandeja de Inox Redonda c/5",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "8",
+      "descricao": "Bandeja de Inox Quadrada",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "9",
+      "descricao": "Bandeja de Inox Oval",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "10",
+      "descricao": "Jarra de Inox c/ 4",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "11",
+      "descricao": "Açucareiro Inox c/ 2",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "12",
+      "descricao": "Impressora Hp",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "13",
+      "descricao": "Scaner HP ",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "14",
+      "descricao": "Micro System",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "15",
+      "descricao": "Xerox Multifuncional",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "16",
+      "descricao": "Filmadora jvc",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "17",
+      "descricao": "Armário Vertical Azul uma porta",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "18",
+      "descricao": "Mesa para computador",
+      "local": "Baixado",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "19",
+      "descricao": "Cadeira para escritório",
+      "local": "Baixado",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "20",
+      "descricao": "Mesa para escritório",
+      "local": "Baixado",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "21",
+      "descricao": "Armário horizontal azul duas portas",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "22",
+      "descricao": "Gabinete azul",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "23",
+      "descricao": "Carregador de bateria allight",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "24",
+      "descricao": "Impressora Hp",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "25",
+      "descricao": "Maquina fotográfica digital sony",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "26",
+      "descricao": "Mesa de Ping Pong",
+      "local": "Deposito",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "27",
+      "descricao": "Mesa de Ping Pong",
+      "local": "Deposito",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "28",
+      "descricao": "Ventilador de Parede",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "29",
+      "descricao": "Caixa de Som Wattsom PR 620",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "30",
+      "descricao": "Caixa de Som Wattsom PR 621",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "31",
+      "descricao": "Mesa de Som 4 canais",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "32",
+      "descricao": "Aplificador WattSom DBS 720 ",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "33",
+      "descricao": "Violão Menphis",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "34",
+      "descricao": "Violão Gianini",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "35",
+      "descricao": "Violão Austin",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "36",
+      "descricao": "Violão Phanton",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "37",
+      "descricao": "Violão MKT",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "38",
+      "descricao": "Violão Austin",
+      "local": "Núcleo",
+      "status": "Ok",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "39",
+      "descricao": "Violão Digiorgio",
+      "local": "Baixado",
+      "status": "Ok",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "40",
+      "descricao": "Violão Digiorgio",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "41",
+      "descricao": "Violão Dod",
+      "local": "Baixado",
+      "status": "Ok",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "42",
+      "descricao": "Violão Stagg",
+      "local": "Baixado",
+      "status": "Ok",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "43",
+      "descricao": "Violão MKT",
+      "local": "Baixado",
+      "status": "Ok",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "44",
+      "descricao": "Violão Austin",
+      "local": "Núcleo",
+      "status": "Ok",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "45",
+      "descricao": "Violão Phanton",
+      "local": "Baixado",
+      "status": "Ok",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "46",
+      "descricao": "Violão Dod",
+      "local": "Núcleo",
+      "status": "Ok",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "47",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "48",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "49",
+      "descricao": "Violão Cort",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "50",
+      "descricao": "Violão Sound",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "51",
+      "descricao": "Teclado M-Audio",
+      "local": "Baixado",
+      "status": "Defeito",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "52",
+      "descricao": "Teclado",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "53",
+      "descricao": "Piano",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "54",
+      "descricao": "Guitarra",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "55",
+      "descricao": "Violão",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "56",
+      "descricao": "Guitarra",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "57",
+      "descricao": "Guitarra",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "58",
+      "descricao": "Guitarra",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "59",
+      "descricao": "Guitarra",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "60",
+      "descricao": "Guitarra",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "61",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "62",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "63",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "64",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "65",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "66",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "67",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "68",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "69",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "70",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "71",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "72",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "73",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "74",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "75",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "76",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "77",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "78",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "79",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "80",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "81",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "82",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "83",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "84",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "85",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "86",
+      "descricao": "Bateria",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "87",
+      "descricao": "Sofá de 3 lugares",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "88",
+      "descricao": "Sofá de 3 lugares",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "90",
+      "descricao": "Tv de Plasma 40 pol.",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": ""
+    },
+    {
+      "id": "91",
+      "descricao": "maquina fotografica",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0,
+      "imagem": "1728414739571.jpg"
+    },
+    {
+      "id": "92",
+      "descricao": "Bomba",
+      "local": "Núcleo",
+      "status": "OK",
+      "valor": 0
+    },
+    {
+      "id": "99",
+      "descricao": "Mesa",
+      "local": "Pavilhão",
+      "status": "Baixado",
+      "valor": 0
+    },
+    {
+      "id": "100",
+      "descricao": "Caneta",
+      "local": "Sala 1",
+      "status": "OK",
+      "valor": 5,
+      "imagem": "1769914632525.png"
+    },
+    {
+      "id": "101",
+      "descricao": "Caneta",
+      "local": "Sala 3",
+      "status": "Defeito",
+      "valor": 5,
+      "imagem": "1770040663867.png"
+    },
+    {
+      "id": "102",
+      "descricao": "Caneta",
+      "local": "Sala 3",
+      "status": "OK",
+      "valor": 5,
+      "imagem": "1770040827071.png"
+    },
+    {
+      "id": "103",
+      "descricao": "Hamburguer",
+      "local": "Sala 1",
+      "status": "OK",
+      "valor": 10,
+      "imagem": "1770041060724.png"
+    },
+    {
+      "id": "104",
+      "descricao": "Hamburguer",
+      "local": "Sala 1",
+      "status": "OK",
+      "valor": 10,
+      "imagem": "1770041173712.png"
+    },
+    {
+      "id": "105",
+      "descricao": "Hamburguer",
+      "local": "Pavilhão",
+      "status": "OK",
+      "valor": 10,
+      "imagem": "1770041290334.png"
+    },
+    {
+      "id": "106",
+      "descricao": "Hamburguer",
+      "local": "Sala 1",
+      "status": "OK",
+      "valor": 10,
+      "imagem": "1770041486695.png"
+    },
+    {
+      "id": "107",
+      "descricao": "Hamburguer",
+      "local": "Sala 1",
+      "status": "OK",
+      "valor": 10,
+      "imagem": "1770041614573.png"
+    },
+    {
+      "id": "108",
+      "descricao": "Hamburguer",
+      "local": "Sala 1",
+      "status": "OK",
+      "valor": 10,
+      "imagem": "1770041826473.png"
+    },
+    {
+      "id": "109",
+      "descricao": "Hamburguer",
+      "local": "Sala 1",
+      "status": "OK",
+      "valor": 10,
+      "imagem": "1770041867499.png"
+    },
+    {
+      "id": "110",
+      "descricao": "Hamburguer",
+      "local": "Sala 1",
+      "status": "OK",
+      "valor": 10,
+      "imagem": "1770041879532.png"
+    },
+    {
+      "id": "111",
+      "descricao": "Hamburguer",
+      "local": "Sala 1",
+      "status": "OK",
+      "valor": 10,
+      "imagem": "1770041926432.png"
+    },
+    {
+      "id": "112",
+      "descricao": "Hamburguer",
+      "local": "Pavilhão",
+      "status": "OK",
+      "valor": 10,
+      "imagem": "1770041971259.png"
+    },
+    {
+      "id": "113",
+      "descricao": "Hamburguer",
+      "local": "Sala 1",
+      "status": "OK",
+      "valor": 10,
+      "imagem": "1770042304734.png"
+    },
+    {
+      "id": "114",
+      "descricao": "É o trem",
+      "local": "Sala 1",
+      "status": "OK",
+      "valor": 10,
+      "imagem": "1770043015038.png"
+    },
+    {
+      "id": "115",
+      "descricao": "Violão Legal",
+      "local": "Sala 1",
+      "status": "OK",
+      "valor": 15
+    },
+    {
+      "id": "116",
+      "descricao": "Gundam",
+      "local": "Sala 1",
+      "status": "",
+      "valor": "12.00",
+      "imagem": "1773324725127.webp"
+    }
+  ],
+  "alunos": [
+    {
+      "id": "1",
+      "nome": "Leandro Silva",
+      "cpf": "444.444.444-44",
+      "curso": "CAI",
+      "valor": "120,00"
+    },
+    {
+      "id": "2",
+      "nome": "Pedro Oliveira",
+      "cpf": "555.555.555-67",
+      "curso": "FIC",
+      "valor": "120,00"
+    }
+  ],
+  "estoquecai": [
+    {
+      "nome": "Camiseta CAI",
+      "p": "10",
+      "m": "10",
+      "g": "10",
+      "gg": "10",
+      "id": "002a"
+    }
+  ],
+  "estoquecaiemp": [
+    {
+      "nome": "Camiseta CAI Empresa",
+      "p": "10",
+      "m": "10",
+      "g": "10",
+      "gg": "10",
+      "id": "eb53"
+    }
+  ],
+  "estoquect": [
+    {
+      "nome": "Camiseta Técnico Noturno",
+      "p": "10",
+      "m": "10",
+      "g": "10",
+      "gg": "10",
+      "id": "e499"
+    }
+  ],
+  "estoqueseduc": [
+    {
+      "nome": "Camiseta SEDUC",
+      "p": "10",
+      "m": "10",
+      "g": "10",
+      "gg": "10",
+      "id": "b43f"
+    }
+  ],
+  "estoquesesi": [
+    {
+      "nome": "Camiseta Sesi",
+      "p": "10",
+      "m": "10",
+      "g": "10",
+      "gg": "10",
+      "id": "eaab"
+    }
+  ],
+  "estoquefic": [
+    {
+      "nome": "Camiseta FIC",
+      "p": "10",
+      "m": "10",
+      "g": "10",
+      "gg": "10",
+      "id": "5ff0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

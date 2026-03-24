@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AAPM - Cadastro Patrimônio</title>
+
+    <!-- Favicon -->
+    <link
+      rel="shortcut icon"
+      href="imagens/A.png"
+      type="image/x-icon"
+      style="height: 20px"
+    />
+
+    <!-- CSS Alert Sweel -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css"
+    />
+
+    <!-- JS Alert Sweel -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- CSS PROJETO  -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- fontawesome -->
+    <script
+      src="https://kit.fontawesome.com/7a95873148.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- CABEÇALHO -->
+    <header>
+      <a href="homeP.html"
+        ><img class="imgHeader" src="imagens/logo-removebg-preview.png" alt=""
+      /></a>
+
+      <!-- Navegação -->
+      <div class="nav-links">
+        <a href="homeP.html">Home</a>
+        <a href="cadastroPatrimonioP.html" class="selecionado"
+          >Cadastro de Patrimônios</a
+        >
+        <a href="controleCamisetas.html">Controle de Camisetas</a>
+        <a href="relatorioTP.html">Relatório Total</a>
+        <a href="buscaNI.html">Busca NI</a>
+        <a href="buscaDescriçao.html">Busca Descrição</a>
+        <a href="buscaLocal.html">Busca por Local</a>
+        <div class="destaque">
+          <a href="Index.html">
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            Sair
+          </a>
+        </div>
+      </div>
+
+      <!-- Menu hambúrguer -->
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </header>
+
+    <hr />
+
+    <!-- MAIN - CONTEÚDO -->
+    <main>
+      <div class="form-container">
+        <h1>Cadastro de Patrimônio</h1>
+        <br />
+        <form id="formCadastroP">
+          <div class="cadastroInput">
+            <div class="form-group">
+              <label for="descricao">Nome:</label>
+              <input type="text" id="descricao" required autofocus />
+            </div>
+
+            <div class="form-group">
+              <label>Local:</label>
+              <div class="localcontainer">
+                <input type="text" id="local" required readonly />
+                <button type="button" onclick="abrirJanela()">
+                  Abrir Conteúdo</button
+                >4
+              </div>
+            </div>
+
+            <!-- Fundo escurecido -->
+            <div id="fundo" onclick="fecharJanela()"></div>
+
+            <!-- Janela com outros conteúdos -->
+            <div id="modal-local" class="form-container">
+              <span class="btn-fechar"
+                ><img onclick="fecharJanela()" src="imagens/fechar.png" alt=""
+              /></span>
+              <div class="escolha-title">
+                <p>Escolha seu local</p>
+              </div>
+              <div class="escolha">
+                <!-- Está sendo populado pelo JavaScript através de um laço de repetição/ ForEach -->
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Status:</label>
+              <select id="status" required>
+                <option value="OK">OK</option>
+                <option value="Defeito">Defeito</option>
+              </select>
+            </div>
+            <!-- Podemos colocar uma lista de opções para saber se está possivel a utilização, se não está disponivel, quebrado etc. -->
+
+            <div class="form-group">
+              <label for="valor">Valor:</label>
+              <input type="number" id="valor" placeholder="0,00" required />
+            </div>
+
+            <div class="form-group">
+              <label>Imagem:</label>
+              <input
+                type="file"
+                name="image"
+                accept="image/*"
+                id="img"
+                required
+              />
+            </div>
+          </div>
+
+          <br />
+
+          <button type="submit" id="cadastroP">Cadastrar</button>
+        </form>
+      </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+      <div>Copyright 2025 © Todos os direitos reservados.</div>
+    </footer>
+
+    <!-- JS PROJETO -->
+    <script src="/scripts/dom.js"></script>
+    <script src="/scripts/state.js"></script>
+    <script src="/script.js"></script>
+    <script src="/scripts/cadastroPatrimonio.js"></script>
+  </body>
+</html>

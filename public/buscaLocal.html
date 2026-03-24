@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AAPM - Busca por Local</title>
+
+    <!-- Favicon -->
+    <link
+      rel="shortcut icon"
+      href="imagens/A.png"
+      type="image/x-icon"
+      style="height: 20px"
+    />
+
+    <!-- CSS PROJETO -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- fontawesome -->
+    <script
+      src="https://kit.fontawesome.com/7a95873148.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- CABEÇALHO -->
+    <header>
+      <a href="homeP.html"
+        ><img class="imgHeader" src="imagens/logo-removebg-preview.png" alt=""
+      /></a>
+
+      <!-- Navegação -->
+      <div class="nav-links">
+        <a href="homeP.html">Home</a>
+        <a href="cadastroPatrimonioP.html">Cadastro de Patrimônios</a>
+        <a href="controleCamisetas.html">Controle de Camisetas</a>
+        <a href="relatorioTP.html">Relatório Total</a>
+        <a href="buscaNI.html">Busca NI</a>
+        <a href="buscaDescriçao.html">Busca Descrição</a>
+        <a href="buscaLocal.html" class="selecionado">Busca por Local</a>
+        <div class="destaque">
+          <a href="Index.html">
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            Sair
+          </a>
+        </div>
+      </div>
+
+      <!-- Menu hambúrguer -->
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </header>
+
+    <hr />
+
+    <!-- MAIN - CONTEÚDO -->
+    <main>
+      <div class="containerBusca">
+        <h1 class="tituloBusca"> Buscar por Local </h1><br />
+        <select name="" id="local_digitado">
+          <option value="Sala 1">Sala 1</option>
+          <option value="Pavilhão">Pavilhão</option>
+          <option value="Auditório">Auditório</option>
+          <option value="Sala 2">Sala 2</option>
+          <option value="Sala 3">Sala 3</option>
+          <option value="Núcleo">Núcleo</option>
+          <option value="Deposito">Depósito</option>
+          <option value="Baixado">Baixado</option>
+        </select>
+
+        <div class="tableBusca">
+
+          <table>
+            <tr class="table-header">
+              <th>ID</th>
+              <th>Descrição</th>
+              <th>Local</th>
+              <th>Status</th>
+              <th>Valor</th>
+            </tr>
+            <tbody id="resultado">
+              <!-- Resultados serão inseridos aqui -->
+            </tbody>
+          </table>
+          <br />
+        
+        </div>
+          
+        <button onclick="buscarPorLocal()">Buscar</button>
+      </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+      <div>Copyright 2025 © Todos os direitos reservados.</div>
+    </footer>
+
+    <!-- JS PROJETO-->
+    <script src="/scripts/dom.js"></script>
+    <script src="/scripts/state.js"></script>
+    <script src="/script.js"></script>
+    <script src="/scripts/buscaLocal.js"></script>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AAPM - Gerenciamento de Camisetas</title>
+
+    <!-- Favicon -->
+    <link
+      rel="shortcut icon"
+      href="imagens/A.png"
+      type="image/x-icon"
+      style="height: 20px"
+    />
+
+    <!-- CSS Alert Sweel -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css"
+    />
+
+    <!-- JS Alert Sweel -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
+
+    <!-- CSS PROJETO -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- fontawesome -->
+    <script
+      src="https://kit.fontawesome.com/7a95873148.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body
+    onload="
+      listarAlunos();
+      exibirEstoque();
+    "
+  >
+    <!-- CABEÇALHO -->
+    <header>
+      <a href="homeP.html"
+        ><img class="imgHeader" src="imagens/logo-removebg-preview.png" alt=""
+      /></a>
+
+      <!-- Navegação -->
+      <div class="nav-links">
+        <a href="homeP.html">Home</a>
+        <a href="cadastroPatrimonioP.html">Cadastro de Patrimônios</a>
+        <a href="controleCamisetas.html" class="selecionado"
+          >Controle de Camisetas</a
+        >
+        <a href="relatorioTP.html">Relatório Total</a>
+        <a href="buscaNI.html">Busca NI</a>
+        <a href="buscaDescriçao.html">Busca Descrição</a>
+        <a href="buscaLocal.html">Busca por Local</a>
+        <div class="destaque">
+          <a href="Index.html">
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            Sair
+          </a>
+        </div>
+      </div>
+
+      <!-- Menu hambúrguer -->
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </header>
+
+    <hr />
+
+    <!-- MAIN - CONTEÚDO -->
+    <main class="painel">
+      <div class="menuControle"></div>
+
+      <div class="conteudoControle"></div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+      <div>Copyright 2025 © Todos os direitos reservados.</div>
+    </footer>
+
+    <!-- JS PROJETO -->
+    <script src="/scripts/dom.js"></script>
+    <script src="/scripts/state.js"></script>
+    <script src="/script.js"></script>
+    <script src="/scripts/controleCamisetas.js"></script>
+  </body>
+</html>
